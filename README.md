@@ -83,8 +83,8 @@ SwiftVisa follows a Retrieval-Augmented Generation workflow:
 | Frontend | Streamlit |
 | AI Model | Llama-based LLM |
 | AI Architecture | Retrieval-Augmented Generation (RAG) |
-| Embeddings | To be confirmed from implementation |
-| Vector Database | To be confirmed from implementation |
+| Embeddings |  sentence-transformers|
+| Vector Database |  ChromaDB|
 
 ## Project Structure
 
@@ -105,7 +105,7 @@ SwiftVisa/
     └── RAG and screening logic
 ```
 
-*Note: Update this structure to match the actual repository.*
+
 
 ## Getting Started
 
